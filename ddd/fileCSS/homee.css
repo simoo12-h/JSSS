@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: myfont;
+    font-size: 18px;
+}
+
+body {
+
+    background: linear-gradient(180deg, #285A48 0%, #1a3a2e 100%);
+    min-height: 100vh;
+    width: 100%;
+    height: 100%;
+    --color: #a748f5;
+    background: linear-gradient(95deg, var(--color) 25%, transparent 25%) -50px 0,
+        linear-gradient(-15deg, var(--color) 25%, transparent 25%) -50px 0,
+        linear-gradient(25deg, transparent 75%, var(--color) 75%) -50px 0,
+        linear-gradient(-45deg, transparent 75%, var(--color) 75%) -50px 0,
+        linear-gradient(-15deg, transparent 75%, var(--color) 75%) -50px 0;
+    background-color: #b669fd;
+    background-size: 40px 40px;
+}
+
+#clock {
+    font-size: 2rem;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sidebar {
+    width: 15%;
+    height: 100vh;
+    background: #222831;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+.sidebar a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: .5em;
+    bottom: 0;
+    left: 0;
+    scale: 0;
+    transition: all;
+    transition-duration: 300ms;
+    transition-timing-function: ease;
+}
+.sidebar a:hover::after {
+    scale: 1;
+    background-image: linear-gradient(to right, #F1E2E2, #B669FD);
+    border-radius: 15px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+    padding: 10px;
+    border-radius: 8px;
+    transition: all;
+    transition-duration: 300ms;
+    transition-timing-function: ease;
+    position: relative;
+
+
+
+}
+
+.sidebar a:hover {
+    display: block;
+    color: black;
+    background-color: #B669FD;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 8px;
+
+}
+
+.main {
+    margin-left: 15%;
+    padding: 20px;
+    width: calc(100% - 15%);
+}
+
+.Search {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+#formulaire {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+    width: 50%;
+    background-color: #E8DBB3;
+    padding: 10px;
+    border-color: #FFFDEB;
+    border: solid 1px;
+    border-radius: 15px;
+}
+
+#sitename {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 15px;
+    color: #7DAACB;
+}
+
+
+.inp-border {
+    padding: 5px;
+    margin: 2em 1em;
+    border-radius: 50px;
+
+}
+
+#sitelink {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+    text-align: center;
+    padding: 15px;
+    outline: none;
+    border: double 0;
+    background: #252525;
+    border-radius: 50px;
+    position: relative;
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    font-size: 1.5rem;
+    color:#FFF9D2
+}
+
+.a1 {
+    background: linear-gradient(330.28deg,
+            #b669fd 100%,
+            #b669fd 100%,
+            #b669fd 100%);
+}
+
+.a1>sitelink {
+    color: #caab98;
+}
+
+.a1>sitelink::placeholder {
+    color: #ff6e1d;
+    opacity: 0.6;
+}
+
+.inp-border:focus-within {
+    background: linear-gradient(330.28deg,
+            #2cfff2 0%,
+            #1e78ff 30.73%,
+            #ff54a6 55.73%,
+            #ff6e1d 79.17%,
+            #ff3e3e 100%);
+}
+
+.inp-border:hover {
+    background: linear-gradient(330.28deg,
+            #2cfff2 0%,
+            #1e78ff 30.73%,
+            #ff54a6 55.73%,
+            #ff6e1d 79.17%,
+            #ff3e3e 100%);
+}
+
+
+#submit {
+    padding: 7px;
+    border-radius: 15px;
+    color: #a748f5;
+    background-color:#252525
+
+}
+
+#cancel {
+
+    padding: 7px;
+    border-radius: 15px;
+    color: #a748f5;
+    background-color:#252525
+
+}
+
+.btns {
+    display: flex;
+    justify-content: center;
+    gap: 2%;
+}
+
+#research {
+    padding: 12px;
+    width: 60%;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+
+
+#supprimer {
+    border-radius: 50%;
+    height: 25px;
+    width: 25px;
+    cursor: pointer;
+    margin: 0;
+    padding: 0;
+    z-index: 2;
+}
+
+#liens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    align-content: space-between;
+    margin-top: 30px;
+    text-align: center;
+}
+
+#liens img {
+    width: 80px;
+    height: 80px;
+    border-radius: 25%;
+    margin-bottom: 10px;
+}
+
+#liens a {
+    text-decoration: none;
+    color: black;
+    transition: all;
+    transition-duration: 300ms;
+    transition-timing-function: ease;
+}
+
+#liens a:hover {
+    transform: translateY(-5px)
+}
+
+
+
+
+
+span {
+    display: inline-block;
+
+}
+
+
+
+@font-face {
+    font-family: myfont;
+    src: url(/Pricedown\ Bl.otf);
+}
+
+
+.btn {
+    padding: 10px 20px;
+    background: #222;
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff3c3c;
+    transform: scale(1.05);
+}
+
+/* From Uiverse.io by laminelawal */
+.input {
+    padding: 10px;
+    width: 120px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    box-shadow: 0 1px gray;
+    font-size: 18px;
+    transition: width 0.3s;
+
+}
+
+.input:focus {
+    outline: 1px solid blue;
+    box-shadow: none;
+    width: 230px;
+}
+
+.input::placeholder {
+    color: blue;
+}

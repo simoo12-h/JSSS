@@ -1,0 +1,116 @@
+body{
+  background-color: #37353E;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+   overflow: hidden;
+
+  width: 100%;
+  height: 100%;
+  --color: #ad58f2;
+
+  background: linear-gradient(95deg, var(--color) 25%, transparent 25%) -50px 0,
+        linear-gradient(-15deg, var(--color) 25%, transparent 25%) -50px 0,
+        linear-gradient(25deg, transparent 75%, var(--color) 75%) -50px 0,
+        linear-gradient(-45deg, transparent 75%, var(--color) 75%) -50px 0,
+        linear-gradient(-15deg, transparent 75%, var(--color) 75%) -50px 0;
+
+  background-color: #b669fd;
+  background-size: 40px 40px;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  background-color:#1B211A;
+  padding: 3.5em; /* ⬅️ كبرنا padding */
+  border-radius: 30px;
+
+  width: 420px; /* ⬅️ كبرنا الفورم */
+  transition: .4s ease-in-out;
+  color: rgb(255, 255, 255);
+
+  box-shadow: rgba(0, 0, 0, 0.4) 1px 2px 2px;
+}
+
+.form:hover {
+  transform: translateX(-0.7em) translateY(-0.7em);
+  border: 1px solid #171717;
+  box-shadow: 15px 15px 0px #666666;
+}
+
+/* TITLE */
+.heading {
+  color: #B13BFF;
+  padding-bottom: 1.5em;
+  text-align: center;
+  font-weight: bold;
+  font-size: 2rem; /* ⬅️ كبرنا العنوان */
+}
+
+/* INPUTS */
+.input {
+  border-radius: 8px;
+  border: 1px solid whitesmoke;
+  background-color: whitesmoke;
+  outline: none;
+
+  padding: 1em; /* ⬅️ كبرنا input */
+  font-size: 1.1rem;
+
+  transition: .4s ease-in-out;
+}
+
+.input:hover {
+  box-shadow: 8px 8px 0px #969696,
+             -4px -4px 12px #ffffff;
+}
+
+.input:focus {
+  background: #ffffff;
+  box-shadow: inset 2px 5px 12px rgba(0,0,0,0.25);
+}
+
+/* BUTTON */
+.form .btn {
+  margin-top: 2em;
+  align-self: center;
+
+  padding: 1em 2em; 
+  border-radius: 12px;
+
+  border: none;
+  color: black;
+
+  font-size: 1.1rem;
+  font-weight: bold;
+
+  transition: .4s ease-in-out;
+
+  box-shadow: rgba(0, 0, 0, 0.4) 1px 1px 1px;
+}
+
+.form .btn:hover {
+  box-shadow: 10px 10px 0px #3c3838,
+             -5px -5px 12px #ffffff;
+  transform: translateX(-0.7em) translateY(-0.7em);
+}
+
+.form .btn:active {
+  transition: .2s;
+  transform: translateX(0em) translateY(0em);
+  box-shadow: none;
+}
+
+.btn{
+  display: inline-block;
+  padding: 1em 2em;
+  text-decoration: none;
+  background: white;
+  color: black;
+  border-radius: 12px;
+}

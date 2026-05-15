@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niggas web site test</title>
+    <link rel="stylesheet" href="/fileCSS/homee.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div id="formulaire" class="inp-border a1" style="display: none;">
+            <input placeholder="Past the link here" name="name1" type="text" id="sitelink">
+            <div class="btns">
+                <button  id="submit" onclick="add()">OK</button>
+                <button  id="cancel" onclick="hideform()">Cancel</button>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <h2>Notes</h2>
+            <div id="clockcontainer">
+                <div style="font-family: myfont;" id="clock">00:00:00</div>
+            </div>
+            <a href="/fileHTML/index.html">Home</a>
+            <a  href="/fileHTML/signin.html">Sing-In</a>
+            <a  href="/fileHTML/login.html">login</a>
+        </div>
+
+
+
+        <audio id="hoverSound" src="/PHOTO_vid/WhatsApp Audio 2026-05-07 at 21.59.06.mpeg Audio 2026-05-07 at 21.59.06.mpeg" preload="auto"></audio>
+
+
+        <div class="main">
+
+            <div class="Search">
+                <input placeholder="Search..." class="input" id="Search" type="text">
+                <button>
+                    <span class="input" id="ajouter" onclick="showform()" onmouseenter="playSound()">ADD</span>
+                </button>
+
+            </div>
+
+            <div id="icons">
+                <div id="liens">
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="/fileJS/script.js"></script>
+</body>
+
+</html>

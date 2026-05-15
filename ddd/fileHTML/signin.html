@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/fileCSS/signin.css">
+</head>
+<body>
+    <!-- From Uiverse.io by VIJAYAACHI --> 
+<div class="form-container">
+  <p class="title">Sing-In</p>
+  <div class="form">
+    <div class="input-group">
+      <label for="name" id="nom">Name</label>
+      <input placeholder="" id="username" name="username" type="text" />
+    </div>
+    <div class="input-group">
+      <label for="phone">Phone</label>
+      <input placeholder="" id="phone" name="phone" type="phone" />
+      <label for="email">Email</label>
+      <input placeholder="" id="email" name="email" type="email" />
+      <label for="location">Mot de passe</label>
+      <input placeholder="" type="password" id="password" />
+    </div>
+    <button class="sign" onclick="valider_input()">Submit</button>
+  </div>
+  <div class="social-message">
+    <div class="line"></div>
+    <p class="message">Entre Details to view Virtual Tour</p>
+    <div class="line"></div>
+  </div>
+</div>
+<script>
+let nom = document.getElementById("nom");
+let phone = document.getElementById("phone");
+let email = document.getElementById("email");
+let password = document.getElementById("password");
+
+function valider_input(){
+  if( nom.value !== "" &&
+    phone.value !== "" &&
+    email.value !== "" &&
+    password.value !== ""){
+    
+      window.location.href = "/fileHTML/homee.html";
+      return true;
+  }else{
+    alert("Please fill all fields!")
+    return false;
+  }
+}
+
+
+</script>
+
+    
+</body>
+</html>

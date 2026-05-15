@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/fileCSS/login.css">
+</head>
+<body>
+<div class="form">
+    <p class="heading">Login</p>
+    <label for="">Nom :</label>
+    <input class="input" placeholder="Username" type="text" id="inputNom">
+    <label for="">Mot de passe :</label>
+    <input class="input" placeholder="Password" type="text" id="password">  
+    <button class="btn" onclick="valider_input()">Submit</button>
+</div>
+<script>
+
+let inputNom = document.getElementById("inputNom");
+let password = document.getElementById("password");
+function valider_input(){
+  if( inputNom.value !== "" &&
+    password.value !== ""){
+    
+      window.location.href = "/fileHTML/homee.html";
+      return true;
+  }else{
+    alert("Please fill all fields!")
+    return false;
+  }
+}
+
+</script>
+    
+</body>
+</html>
